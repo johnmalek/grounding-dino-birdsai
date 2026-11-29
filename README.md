@@ -14,16 +14,6 @@ The final system combines the B2 fine-tuning configuration at epoch 1 with
 official `TestReal` split, COCO mAP improves from **5.49% to 11.44%** relative
 to the zero-shot baseline.
 
-## Project status
-
-- [x] Validate BIRDSAI annotations and build frame manifests
-- [x] Create sequence-level splits without temporal leakage
-- [x] Convert MOT annotations to COCO detection format
-- [x] Establish a zero-shot Grounding DINO baseline
-- [x] Compare B1, B2, and B3 fine-tuning configurations
-- [x] Select checkpoints and scale settings on validation only
-- [x] Evaluate the frozen final system once on `TestReal`
-
 ## Repository structure
 
 ```text
