@@ -1,7 +1,5 @@
 # Experiment A: Zero-shot Grounding DINO on BirdsAI Thermal Imagery
 
-Generated: 2026-11-09T12:24:37.156308+00:00
-
 ## Research question
 
 How well does pretrained zero-shot Grounding DINO transfer to BirdsAI thermal imagery without training or fine-tuning?
