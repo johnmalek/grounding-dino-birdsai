@@ -1,4 +1,4 @@
-# Grounding DINO for BIRDSAI Thermal Imagery
+# Improving Grounding DINO for BIRDSAI Thermal Imagery
 
 [![Tests](https://github.com/johnmalek/grounding-dino-birdsai/actions/workflows/ci.yml/badge.svg)](https://github.com/johnmalek/grounding-dino-birdsai/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
